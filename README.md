@@ -6,12 +6,12 @@
 
 > **Project scope:** A four-page analytical dashboard exploring route efficiency, delivery service quality, driver activity, and opportunities for operational improvement. The transport cost analysis is a **hypothetical simulation**, not a record of realized savings.
 
-### Explore the dashboard
+## Explore the interactive dashboard
 
 **[🚀 Open the interactive Looker Studio dashboard](https://datastudio.google.com/reporting/96fb8f5b-a1be-4237-b289-82d7e3e9b122)**  
 **[📄 View the four-page dashboard PDF](dashboards/looker-studio/Last-Mile-Delivery-Dashboard.pdf)**
 
-The interactive report is the primary visualization. The PDF and screenshots provide static documentation and a fallback if access to the live report is restricted. Public viewing depends on the Looker Studio report's sharing permissions.
+The interactive Looker Studio report is the primary deliverable. The PDF and screenshots provide static documentation and a fallback if the live report is temporarily unavailable. Access to the live report depends on its sharing permissions.
 
 ## Project overview
 
@@ -41,7 +41,7 @@ This portfolio project is based on the following openly published research datas
 
 > Konovalenko, A., Hvattum, L. M., & Iversen, K. A. H. (2024). *Last-mile delivery route deviations dataset: planned vs. actual routes* (Version 1) [Dataset]. Mendeley Data. https://doi.org/10.17632/kkwgfvmtxn.1
 
-**Adaptations and original contributions by Riven Trisyn:** The source data was used for data preparation, derived performance indicators, aggregations, dashboard visualizations, operational interpretation, and proposed follow-up analyses. The transport cost and savings scenarios are **additional hypothetical models created for this portfolio**, not costs, assumptions, or savings reported by the dataset authors.
+**Adaptations and original contributions by Riven Trisyn:** This portfolio includes data preparation, derived performance indicators, aggregations, dashboard visualizations, operational interpretation, and proposed follow-up analyses based on the research dataset. The transport cost and savings scenarios are **additional hypothetical models created for this portfolio**, not costs, assumptions, or savings reported by the dataset authors.
 
 **Attribution and license notice:** Credit for the underlying dataset belongs to the original authors. The source dataset is distributed under CC BY 4.0; the dashboard, calculations, interpretations, and presentation are adaptations/additions made for this portfolio. The authors of the original dataset are not presented as endorsing this analysis.
 
@@ -63,9 +63,9 @@ The figures below are reproduced from the final dashboard export. They describe 
 
 The stop-level late rate is approximately `23,718 / 213,122 = 11.13%` (rounded). The dashboard also reports **77.49% within-window** and **11.38% early-arrival** stop rates.
 
-## Dashboard gallery — Looker Studio
+## Dashboard gallery — Looker Studio (four pages)
 
-**[Explore the live, interactive four-page report](https://datastudio.google.com/reporting/96fb8f5b-a1be-4237-b289-82d7e3e9b122)** to navigate its pages and, where available, interact with dashboard controls. The screenshots below and the [downloadable PDF](dashboards/looker-studio/Last-Mile-Delivery-Dashboard.pdf) are static exports retained for reference.
+Explore the [interactive four-page Looker Studio report](https://datastudio.google.com/reporting/96fb8f5b-a1be-4237-b289-82d7e3e9b122). The screenshots below and the [dashboard PDF](dashboards/looker-studio/Last-Mile-Delivery-Dashboard.pdf) are static exports retained for reference.
 
 ### 1. Executive overview
 
@@ -110,7 +110,7 @@ Presents an **illustrative cost model** with an estimated cost breakdown, baseli
 | Improvement 15% | Rp 5,051,770,036.28 | Rp 11,261,772.12 | 0.22% |
 | Improvement 20% | Rp 5,048,016,112.24 | Rp 15,015,696.15 | 0.30% |
 
-**Important:** These are illustrative calculations based on model assumptions. The dashboard does not establish actual operating expenditure, actual savings, an implemented intervention, or a causal effect.
+**Important:** These are illustrative calculations based on hypothetical model assumptions. The dashboard does not establish actual operating expenditure, realized savings, an implemented intervention, or a causal effect.
 
 ## Potential operational follow-up
 
@@ -138,7 +138,7 @@ The repository is organized around the **business problem**, not a single visual
 ## Scope and interpretation notes
 
 - **Current scope:** The report covers Denmark and Norway, consistent with the original research dataset. The original dataset, its authors, publication date, DOI, and CC BY 4.0 license are credited above. The dataset publication date is not treated as the date on which delivery events occurred.
-- **Interactive and static views:** A Looker Studio report link is provided for interactive exploration (subject to report-sharing permissions); the PDF and four screenshots are static exports in this repository. The underlying records are not provided here.
+- **Interactive and static views:** The Looker Studio report is linked for interactive exploration (subject to report-sharing permissions). The PDF and four screenshots are static exports in this repository; the underlying records are not provided here.
 - **Definitions:** KPI labels follow the dashboard. Detailed calculation logic, schema, and transformation lineage should be published only when the source methodology is available for documentation.
 - **No causal claim:** Correlations between sequence changes, distance variation, and late deliveries are investigation leads, not proof that one caused another.
 - **Cost modeling:** All fuel, trip-cost, and savings figures should be read as **hypothetical estimates**. They are not realized operational results.
