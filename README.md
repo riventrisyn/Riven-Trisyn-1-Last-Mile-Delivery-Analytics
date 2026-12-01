@@ -6,6 +6,13 @@
 
 > **Project scope:** A four-page analytical dashboard exploring route efficiency, delivery service quality, driver activity, and opportunities for operational improvement. The transport cost analysis is a **hypothetical simulation**, not a record of realized savings.
 
+### Explore the dashboard
+
+**[🚀 Open the interactive Looker Studio dashboard](https://datastudio.google.com/reporting/96fb8f5b-a1be-4237-b289-82d7e3e9b122)**  
+**[📄 View the four-page dashboard PDF](dashboards/looker-studio/Last-Mile-Delivery-Dashboard.pdf)**
+
+The interactive report is the primary visualization. The PDF and screenshots provide static documentation and a fallback if access to the live report is restricted. Public viewing depends on the Looker Studio report's sharing permissions.
+
 ## Project overview
 
 Last-mile delivery requires balancing route efficiency, reliable arrival performance, and operating cost. This project organizes route- and stop-level performance indicators into a practical analytical view for identifying patterns, prioritizing investigations, and communicating potential improvement scenarios.
@@ -27,7 +34,7 @@ This portfolio project is based on the following openly published research datas
 - **Published:** 13 December 2024
 - **Publisher / version:** Mendeley Data, Version 1
 - **DOI:** [10.17632/kkwgfvmtxn.1](https://doi.org/10.17632/kkwgfvmtxn.1)
-- **Original data file:** `routes_performance.xlsx`
+- **Original data file used for this project:** `routes_performance.xlsx`
 - **Dataset license:** [Creative Commons Attribution 4.0 International (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/)
 
 **Suggested dataset citation:**
@@ -56,11 +63,9 @@ The figures below are reproduced from the final dashboard export. They describe 
 
 The stop-level late rate is approximately `23,718 / 213,122 = 11.13%` (rounded). The dashboard also reports **77.49% within-window** and **11.38% early-arrival** stop rates.
 
-## Dashboard gallery — static export
+## Dashboard gallery — Looker Studio
 
-The current public deliverable is a **static PDF export** of the four-page Looker Studio report. Screenshots are included below for convenient viewing on GitHub; a live interactive report link can be added later if public access is enabled.
-
-**[View all four dashboard pages (PDF)](dashboards/looker-studio/Last-Mile-Delivery-Dashboard.pdf)**
+**[Explore the live, interactive four-page report](https://datastudio.google.com/reporting/96fb8f5b-a1be-4237-b289-82d7e3e9b122)** to navigate its pages and, where available, interact with dashboard controls. The screenshots below and the [downloadable PDF](dashboards/looker-studio/Last-Mile-Delivery-Dashboard.pdf) are static exports retained for reference.
 
 ### 1. Executive overview
 
@@ -105,7 +110,7 @@ Presents an **illustrative cost model** with an estimated cost breakdown, baseli
 | Improvement 15% | Rp 5,051,770,036.28 | Rp 11,261,772.12 | 0.22% |
 | Improvement 20% | Rp 5,048,016,112.24 | Rp 15,015,696.15 | 0.30% |
 
-**Important:** These are illustrative calculations based on model assumptions. The PDF does not establish actual operating expenditure, actual savings, an implemented intervention, or a causal effect.
+**Important:** These are illustrative calculations based on model assumptions. The dashboard does not establish actual operating expenditure, actual savings, an implemented intervention, or a causal effect.
 
 ## Potential operational follow-up
 
@@ -121,23 +126,23 @@ These are **proposed next actions**, not interventions claimed to have been exec
 
 ## Tools & future extensions
 
-| Area | Status |
-|---|---|
-| Looker Studio dashboard | ✅ Completed — four-page PDF and screenshots included |
-| Metabase visualization | Planned extension |
-| Power BI visualization | Optional planned extension |
-| Public data-transformation scripts / reproducible dataset | Not included in this initial public release |
+| Area | Status | Link |
+|---|---|---|
+| Looker Studio dashboard | ✅ Completed — four-page interactive report plus PDF/screenshots | [Open live dashboard](https://datastudio.google.com/reporting/96fb8f5b-a1be-4237-b289-82d7e3e9b122) |
+| Metabase visualization | Planned extension | — |
+| Power BI visualization | Optional planned extension | — |
+| Public data-transformation scripts / reproducible dataset | Not included in this initial public release | — |
 
 The repository is organized around the **business problem**, not a single visualization tool. Additional implementations can be added under `dashboards/` without creating a different project for the same analytical case.
 
 ## Scope and interpretation notes
 
-- **Current scope:** The exported report covers Denmark and Norway, consistent with the original research dataset. The original dataset, its authors, publication date, DOI, and CC BY 4.0 license are credited above. The dataset publication date is not treated as the date on which delivery events occurred.
-- **Static report:** Figures are taken from a downloaded dashboard PDF; interactive filters and underlying records are not provided in this repository.
+- **Current scope:** The report covers Denmark and Norway, consistent with the original research dataset. The original dataset, its authors, publication date, DOI, and CC BY 4.0 license are credited above. The dataset publication date is not treated as the date on which delivery events occurred.
+- **Interactive and static views:** A Looker Studio report link is provided for interactive exploration (subject to report-sharing permissions); the PDF and four screenshots are static exports in this repository. The underlying records are not provided here.
 - **Definitions:** KPI labels follow the dashboard. Detailed calculation logic, schema, and transformation lineage should be published only when the source methodology is available for documentation.
 - **No causal claim:** Correlations between sequence changes, distance variation, and late deliveries are investigation leads, not proof that one caused another.
 - **Cost modeling:** All fuel, trip-cost, and savings figures should be read as **hypothetical estimates**. They are not realized operational results.
-- **Data sharing:** This initial public version contains the dashboard export and documentation, not a copy of the raw workbook. Any future dataset or scripts should preserve attribution and change notices, and be reviewed for privacy and appropriate publication scope before release.
+- **Data sharing:** This initial public version contains the dashboard exports and documentation, not a copy of the raw workbook. Any future dataset or scripts should preserve attribution and change notices, and be reviewed for privacy and appropriate publication scope before release.
 
 ## Repository structure
 
