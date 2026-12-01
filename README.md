@@ -18,6 +18,26 @@ Last-mile delivery requires balancing route efficiency, reliable arrival perform
 - Which routes warrant additional operational investigation?
 - How would modeled transport costs change under hypothetical improvement assumptions?
 
+## Dataset source & attribution
+
+This portfolio project is based on the following openly published research dataset:
+
+- **Dataset title:** [Last-mile delivery route deviations dataset: planned vs. actual routes](https://data.mendeley.com/datasets/kkwgfvmtxn/1)
+- **Authors:** Anna Konovalenko, Lars Magnus Hvattum, and Kim Aleksander Hammer Iversen
+- **Published:** 13 December 2024
+- **Publisher / version:** Mendeley Data, Version 1
+- **DOI:** [10.17632/kkwgfvmtxn.1](https://doi.org/10.17632/kkwgfvmtxn.1)
+- **Original data file:** `routes_performance.xlsx`
+- **Dataset license:** [Creative Commons Attribution 4.0 International (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/)
+
+**Suggested dataset citation:**
+
+> Konovalenko, A., Hvattum, L. M., & Iversen, K. A. H. (2024). *Last-mile delivery route deviations dataset: planned vs. actual routes* (Version 1) [Dataset]. Mendeley Data. https://doi.org/10.17632/kkwgfvmtxn.1
+
+**Adaptations and original contributions by Riven Trisyn:** The source data was used for data preparation, derived performance indicators, aggregations, dashboard visualizations, operational interpretation, and proposed follow-up analyses. The transport cost and savings scenarios are **additional hypothetical models created for this portfolio**, not costs, assumptions, or savings reported by the dataset authors.
+
+**Attribution and license notice:** Credit for the underlying dataset belongs to the original authors. The source dataset is distributed under CC BY 4.0; the dashboard, calculations, interpretations, and presentation are adaptations/additions made for this portfolio. The authors of the original dataset are not presented as endorsing this analysis.
+
 ## Executive snapshot
 
 The figures below are reproduced from the final dashboard export. They describe the analyzed dataset; they are not presented as results from a live production system.
@@ -36,7 +56,7 @@ The figures below are reproduced from the final dashboard export. They describe 
 
 The stop-level late rate is approximately `23,718 / 213,122 = 11.13%` (rounded). The dashboard also reports **77.49% within-window** and **11.38% early-arrival** stop rates.
 
-## Interactive dashboard — static export
+## Dashboard gallery — static export
 
 The current public deliverable is a **static PDF export** of the four-page Looker Studio report. Screenshots are included below for convenient viewing on GitHub; a live interactive report link can be added later if public access is enabled.
 
@@ -112,12 +132,12 @@ The repository is organized around the **business problem**, not a single visual
 
 ## Scope and interpretation notes
 
-- **Current scope:** The exported report displays observations for Denmark and Norway. The export does not specify a verified original data source, collection dates, or data-usage license, so none are asserted here.
+- **Current scope:** The exported report covers Denmark and Norway, consistent with the original research dataset. The original dataset, its authors, publication date, DOI, and CC BY 4.0 license are credited above. The dataset publication date is not treated as the date on which delivery events occurred.
 - **Static report:** Figures are taken from a downloaded dashboard PDF; interactive filters and underlying records are not provided in this repository.
 - **Definitions:** KPI labels follow the dashboard. Detailed calculation logic, schema, and transformation lineage should be published only when the source methodology is available for documentation.
 - **No causal claim:** Correlations between sequence changes, distance variation, and late deliveries are investigation leads, not proof that one caused another.
 - **Cost modeling:** All fuel, trip-cost, and savings figures should be read as **hypothetical estimates**. They are not realized operational results.
-- **Data sharing:** The initial public version contains only the dashboard export and this documentation. Any future dataset or scripts must be checked for redistribution rights, confidentiality, and personal information before publication.
+- **Data sharing:** This initial public version contains the dashboard export and documentation, not a copy of the raw workbook. Any future dataset or scripts should preserve attribution and change notices, and be reviewed for privacy and appropriate publication scope before release.
 
 ## Repository structure
 
