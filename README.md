@@ -126,12 +126,18 @@ These are **proposed next actions**, not interventions claimed to have been exec
 
 ## Tools & future extensions
 
-| Area | Status | Link |
-|---|---|---|
-| Looker Studio dashboard | ✅ Completed — four-page interactive report plus PDF/screenshots | [Open live dashboard](https://datastudio.google.com/reporting/96fb8f5b-a1be-4237-b289-82d7e3e9b122) |
-| Metabase visualization | Planned extension | — |
-| Power BI visualization | Optional planned extension | — |
-| Public data-transformation scripts / reproducible dataset | Not included in this initial public release | — |
+| Tool | Purpose | Status | Link |
+|---|---|---|---|
+| SQL | Data querying, transformation, and analysis | Completed — scripts not yet published | — |
+| DBeaver | SQL development and query management | Completed | — |
+| Microsoft Excel | Data processing and validation | Completed | — |
+| Google Sheets | Spreadsheet analysis and data preparation | Completed | — |
+| Looker Studio | Interactive dashboard development and visualization | Completed — four-page dashboard, PDF, and screenshots | [Explore live dashboard](https://datastudio.google.com/reporting/96fb8f5b-a1be-4237-b289-82d7e3e9b122) |
+| Metabase | Additional data visualization | Planned | — |
+| Power BI | Additional data visualization | Optional future extension | — |
+| Public transformation scripts / reproducible dataset | Share documented processing steps and reproducibility materials | Not included in this release | — |
+
+**Technical workflow:** SQL and DBeaver were used for querying and transforming the data; Microsoft Excel and Google Sheets supported spreadsheet processing and validation; Looker Studio was used to build the interactive report. Transformation scripts and working spreadsheets are not included in this public release, so the repository currently documents the analytical results rather than a fully reproducible pipeline.
 
 The repository is organized around the **business problem**, not a single visualization tool. Additional implementations can be added under `dashboards/` without creating a different project for the same analytical case.
 
